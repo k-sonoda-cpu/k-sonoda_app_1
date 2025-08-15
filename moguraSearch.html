@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>
+            もぐら探し
+        </title>
+        <meta name="description" content="もぐら探し">
+        <meta name="viewport" content="width=device-width">
+       
+        <link rel="stylesheet" href="mogura.css">
+     
+    </head>
+    <body>
+        <h3>もぐら探し</h3>
+        
+      <div class="backgroundmogura"></div>
+    
+        <input type="radio" name="mode" id="mode-black" checked hidden>
+        <input type="radio" name="mode" id="mode-yellow" hidden>
+        
+        <div id="mado1">
+        <div id="box1">
+
+          <label id="target">
+          <span class="label-text"></span>
+          </label>
+
+        <div class="a">
+      <label id="a1" for="mode-yellow">
+        <span class="label-text">ライト</span>
+        <span class="label-box"></span>
+      </label>
+
+      <label id="a2" for="mode-black">
+        <span class="label-text">隠す</span>
+        <span class="label-box"></span>
+      </label>
+<div class="c">
+
+<div class="counter-table">
+  <div id="counterB1" class="counter">
+    <div class="title aka">あか</div>
+    <div class="count">0</div>
+  </div>
+  <div id="counterB2" class="counter">
+    <div class="title ao">あお</div>
+    <div class="count">0</div>
+  </div>
+  <div id="counterB3" class="counter">
+    <div class="title midori">みどり</div>
+    <div class="count">0</div>
+  </div>
+</div>
+
+<button id="resetBtn">リセット</button>
+
+
+        </div>
+    
+        </div>
+
+        </div>
+      
+        <div id="box2">
+         
+        <div id="b1">
+        </div>
+        <div id="b2">
+        </div>
+        <div id="b3">
+        </div>
+            
+        </div>
+
+        </div>
+
+ 
+        <script src="moguraCount.js"></script>
+
+    </body>
+</html>

@@ -1,0 +1,204 @@
+.backgroundmogura {
+  background-image: url("backgroundmogura.png");
+  background-size: 200px 150px;
+  width: 200px;
+  height: 150px;
+  position: absolute;
+  top: 50px;
+  left: 40px;
+  opacity: 0.5;
+  background-color: rgba(0, 0, 0, 0.5);
+  background-blend-mode: lighten;
+}
+
+body {
+  background-image: url("墨の雲の風景.png");
+  background-size: cover;
+  background-color: rgba(100, 100, 100, 0.5);
+  background-blend-mode: lighten;
+  position: relative;
+}
+
+#mado1{
+display: flex;
+justify-content: space-around;
+      }
+
+#box2{
+    box-sizing: border-box;
+    border: 1px solid gray;
+    width: 500px;
+    height: 500px;
+    min-width:0; 
+}
+#box1 { flex:1; position:relative; }
+#a1, #a2{
+  display: grid; align-items:center; gap:1px; cursor:pointer;
+  grid-template-columns: var(--text-col) 25px;
+}
+.label-text{ font-size:16px; color:#000; }
+.a {
+  position:absolute;
+  top:100px;
+  left:250px;
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  --text-col: 5em; 
+}
+
+.c{
+  position: absolute;
+  left: -200px;
+  top: 240px;
+  display: block;
+}
+
+#a1 .label-box{
+  width:50px; height:50px; background:yellow; border:2px solid gray; display:inline-block;
+}
+#a2 .label-box{
+  width:50px; height:50px; background:black; border:2px solid gray; display:inline-block;
+}
+
+#box2 {
+    flex: 2;
+    background-color: black;
+    background-image: none;
+    position: relative;
+}
+
+#b1{
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 0px;
+    left: 0px;
+    background-image: url("moguraR.png");
+    background-size: cover;
+  background-position: center;
+    animation: b1 2s linear infinite alternate;
+    }
+
+#b2{
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 200px;
+    left: 200px;
+    background-image: url("moguraB.png");
+    background-size: cover;
+  background-position: center;
+    animation: b2 4s linear infinite alternate;
+    }
+
+#b3{
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 450px;
+    left: 450px;
+    background-image: url("moguraG.png");
+    background-size: cover;
+    background-position: center;
+    animation: b3 8s linear infinite alternate;
+     }
+
+#b1 { top: 0; left: 0; }
+#b2 { top: 200px; left: 0; animation-delay: 0.5s; }
+#b3 { top: 450px; left: 0; animation-delay: 1s; }
+
+@keyframes b1 {
+    from { left: 0; }                      
+    to   { left: calc(100% - 50px); }  }
+@keyframes b2 {
+    from { left: 0; }                      
+    to   { left: calc(100% - 50px); }  }
+@keyframes b3 {
+    from { left: 0; }                      
+    to   { left: calc(100% - 50px); } } 
+
+.label-text {
+  font-size: 16px;
+  color: black;
+}
+
+#mode-yellow:checked ~ #mado1 #box2{ background: white; }
+#mode-black:checked  ~ #mado1 #box2{ background: black; background-image: none;
+cursor: crosshair; 
+}
+
+#mode-black:checked ~ #mado1 #box2 #b1,
+#mode-black:checked ~ #mado1 #box2 #b2,
+#mode-black:checked ~ #mado1 #box2 #b3 {
+  background-image: none;
+  background-color: transparent;
+  cursor: grab;
+  }
+
+#mode-black:checked ~ #mado1 #box2 #b1:hover {
+  background-image: url("moguraRb.png");
+  transform: scale(2.0);
+  transition: transform 0.4s ease-in;
+ }
+#mode-black:checked ~ #mado1 #box2 #b2:hover {
+  background-image: url("moguraBb.png");
+  transform: scale(1.5);
+  transition: transform 0.2s ease-out;
+}
+#mode-black:checked ~ #mado1 #box2 #b3:hover {
+  background-image: url("moguraGb.png");
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+}
+
+.counter-table > .counter {
+  display: table-cell;
+  border: 1px solid #ccc;
+  text-align: center;
+  padding: 8px;
+  vertical-align: middle;
+  width: 800px;
+  }
+
+.counter .title {
+  font-weight: bold;
+  margin-bottom: 4px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #ccc;
+}
+
+.counter .count {
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+.counter-table > div {
+  display: table-cell;
+  border: 1px solid #ccc;
+  text-align: center;
+  padding: 8px;
+}
+
+.aka {
+  color: red;
+  font-weight: bold;
+}
+
+.ao {
+  color: blue;
+  font-weight: bold;
+}
+
+.midori {
+  color: green;
+  font-weight: bold;
+}
+
+#resetBtn {
+padding: 3px;
+margin-top: 24px;
+cursor: pointer;
+}

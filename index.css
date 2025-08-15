@@ -1,0 +1,64 @@
+body {
+  transform: scale(1.2);
+  transform-origin: top center;
+}
+
+.gamennomannaka {
+ min-height: 100dvh;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  padding-top: 12vh;
+}
+
+.title-inline-block {
+  display: inline-block;
+  position: relative;
+}
+
+.title {
+  margin: 0 0 0.75rem;
+  font-size: 2.5rem;
+  line-height: 2.0;
+  text-align: center;
+  white-space: nowrap;
+  transform: scaleX(1.2);
+}
+
+.taitle-h3 {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  row-gap: .4rem;
+  padding-top: .50rem;
+}
+
+.taitle-h3 h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 2.0;
+}
+
+.taitle-h3 h3 img {
+  display: block;
+  margin: 0.3rem auto;
+  max-height: 40px;
+  }
+
+.taitle-h3 .title-image {
+  max-width: 120px;
+  height: auto;
+  cursor: pointer;
+}
+
+.img-details > summary::before {
+  content: "画像を表示";
+  cursor: pointer;
+}
+
+.img-details[open] > summary::before {
+  content: "画像を非表示";
+}
